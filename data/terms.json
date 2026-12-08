@@ -1,0 +1,182 @@
+{
+  "brightvale": {
+    "name": "Brightvale Foods",
+    "fuel_surcharge_pct": null,
+    "items": {
+      "BV-4471": {
+        "name": "Extra virgin olive oil 3 L",
+        "case_size": 4,
+        "prices": [
+          [
+            "2026-01-15",
+            18.4
+          ],
+          [
+            "2026-09-01",
+            19.2
+          ]
+        ],
+        "lock": {
+          "price": 18.4,
+          "until": "2026-12-31"
+        }
+      },
+      "BV-2210": {
+        "name": "Canned tomatoes 28 oz",
+        "case_size": 12,
+        "prices": [
+          [
+            "2026-01-15",
+            1.15
+          ]
+        ],
+        "tier": {
+          "min_qty": 48,
+          "price": 0.99
+        }
+      },
+      "BV-3302": {
+        "name": "Long-grain rice 25 lb",
+        "case_size": 1,
+        "prices": [
+          [
+            "2026-01-15",
+            21.5
+          ],
+          [
+            "2026-10-01",
+            22.75
+          ]
+        ]
+      },
+      "BV-5150": {
+        "name": "Penne pasta 1 lb",
+        "case_size": 20,
+        "prices": [
+          [
+            "2026-01-15",
+            1.495
+          ]
+        ]
+      },
+      "BV-6001": {
+        "name": "Marinara sauce 24 oz",
+        "case_size": 12,
+        "prices": [
+          [
+            "2026-01-15",
+            2.35
+          ]
+        ]
+      }
+    }
+  },
+  "northwind": {
+    "name": "Northwind Paper Co.",
+    "fuel_surcharge_pct": 3.0,
+    "items": {
+      "NW-100": {
+        "name": "Paper bags, 500 ct",
+        "case_size": 1,
+        "prices": [
+          [
+            "2026-02-01",
+            32.0
+          ]
+        ]
+      },
+      "NW-220": {
+        "name": "Receipt rolls",
+        "case_size": 50,
+        "prices": [
+          [
+            "2026-02-01",
+            0.85
+          ]
+        ],
+        "tier": {
+          "min_qty": 200,
+          "price": 0.78
+        }
+      },
+      "NW-310": {
+        "name": "16 oz cups, 1000 ct",
+        "case_size": 1,
+        "prices": [
+          [
+            "2026-02-01",
+            54.0
+          ],
+          [
+            "2026-09-15",
+            57.5
+          ]
+        ]
+      },
+      "NW-405": {
+        "name": "Napkins, 500 pack",
+        "case_size": 6,
+        "prices": [
+          [
+            "2026-02-01",
+            6.995
+          ]
+        ]
+      }
+    }
+  },
+  "harbor": {
+    "name": "Harbor Beverage Distributors",
+    "fuel_surcharge_pct": null,
+    "items": {
+      "HB-1001": {
+        "name": "Cola 12-pack",
+        "case_size": 2,
+        "prices": [
+          [
+            "2026-04-01",
+            5.6
+          ]
+        ]
+      },
+      "HB-2005": {
+        "name": "Spring water 24-pack",
+        "case_size": 1,
+        "prices": [
+          [
+            "2026-04-01",
+            4.25
+          ]
+        ],
+        "tier": {
+          "min_qty": 30,
+          "price": 3.95
+        }
+      },
+      "HB-3300": {
+        "name": "Energy drink 4-pack",
+        "case_size": 6,
+        "prices": [
+          [
+            "2026-04-01",
+            7.1
+          ],
+          [
+            "2026-10-15",
+            7.45
+          ]
+        ]
+      },
+      "HB-4410": {
+        "name": "Orange juice 12 oz",
+        "case_size": 24,
+        "prices": [
+          [
+            "2026-04-01",
+            1.245
+          ]
+        ]
+      }
+    }
+  }
+}
